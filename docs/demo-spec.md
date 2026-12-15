@@ -15,9 +15,11 @@ A local web dashboard, the **Software Factory**, shows a Kanban board, a team of
 | Repo | Role |
 |---|---|
 | `andrelandgraf/agent-ready-postgres` | The Software Factory dashboard, the agent sequence, the reset script, and the Copilot CLI e2e skill |
-| `andrelandgraf/vibecastly` | The app being built. Gets migration files, the preview workflow, and the addons feature on a pre-pushed branch |
+| [neon-solutions/vibecastly](https://github.com/neon-solutions/vibecastly) | The app being built. Gets migration files, the preview workflow, and the addons feature on a pre-pushed branch |
 
 ### Accounts
+
+The demo ran before vibecastly moved to `neon-solutions`. The accounts, secrets, and token scopes below describe the original setup.
 
 | Service | Account | Resource |
 |---|---|---|

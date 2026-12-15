@@ -9,7 +9,7 @@ Agents ship fast when they can check their work. For operational systems, that c
 1. Drag the **Addons** card from Draft into To do.
 2. The Builder agent picks it up. A real Neon branch, `dev/addons`, appears in the branches panel.
 3. A Security reviewer joins, and the dashboard opens a real pull request from `feat/addons` into `demo/main` on vibecastly.
-4. The PR's [preview workflow](https://github.com/andrelandgraf/vibecastly/blob/demo/main/.github/workflows/preview.yml) creates `preview/pr-<n>` from production, runs the Drizzle migration on it, posts the schema diff, and deploys a Vercel preview wired to that branch. Each step shows live on the dashboard.
+4. The PR's [preview workflow](https://github.com/neon-solutions/vibecastly/blob/demo/main/.github/workflows/preview.yml) creates `preview/pr-<n>` from production, runs the Drizzle migration on it, posts the schema diff, and deploys a Vercel preview wired to that branch. Each step shows live on the dashboard.
 5. Run `./scripts/e2e`. Copilot CLI signs in to the preview with agent-browser, adds a `PartyHat` addon, types `@Andre wearing @PartyHat on stage at GitHub Universe`, and uploads one screenshot to the dashboard. It checks the row on the preview branch with the Neon MCP server.
 
 The agents on the board are animation; every branch, PR, check, preview, and screenshot is real. Nothing merges, so vibecastly production is never migrated. If the live preview is not green three minutes after the PR opens, or it fails, the dashboard switches to a prepared PR labeled `demo-fallback` and says so.

@@ -23,9 +23,11 @@ export const FACTORY = {
   fallbackAfterMs: 180_000,
 } as const;
 
+const REPO_URL = 'https://github.com/neon-solutions/vibecastly';
+
 export const LINKS = {
-  repo: `https://github.com/${FACTORY.repo.owner}/${FACTORY.repo.name}`,
-  actions: `https://github.com/${FACTORY.repo.owner}/${FACTORY.repo.name}/actions`,
+  repo: REPO_URL,
+  actions: `${REPO_URL}/actions`,
   neonProject: `https://console.neon.tech/app/projects/${FACTORY.neon.projectId}`,
   neonBranch: (branchId: string) =>
     `https://console.neon.tech/app/projects/${FACTORY.neon.projectId}/branches/${branchId}`,
